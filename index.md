@@ -45,10 +45,6 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
   </summary>
   <div class="program-block-body">
     <div class="card-grid is-stacked">
-      <a href="{{ site.baseurl }}/taskList/wiscurds-development-structure">
-        <p class="card-title">Development Structure Overview</p>
-        <p class="card-desc">How the Farm2Facts project is put together and how development work is organized. Coming soon.</p>
-      </a>
       <a href="{{ site.baseurl }}/taskList/wiscurds-key-milestones">
         <p class="card-title">Project Milestones</p>
         <p class="card-desc">The program as a series of phases. What each phase covers, what you are expected to complete before moving on, and the deliverables and success criteria for the program as a whole.</p>
@@ -67,6 +63,10 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
   <a href="STUDENT_ONBOARDING_PLAN">
     <p class="card-title">Onboarding Steps</p>
     <p class="card-desc">Start here. Git and GitLab concepts, links to both repos, database access details, and everything you need before writing any code.</p>
+  </a>
+  <a href="taskList/wiscurds-development-structure">
+    <p class="card-title">Development Structure Overview</p>
+    <p class="card-desc">A visual overview of how Farm2Facts is built: the tech stack, who uses the platform, and how data moves through it.</p>
   </a>
   <a href="docs/guides/">
     <p class="card-title">Workflow Guides</p>
