@@ -17,7 +17,30 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
 
 **Our Platform:** <a href="https://account.farm2facts.org/app/" target="_blank" rel="noopener noreferrer">Farm2Facts App</a>
 
-## Programs
+## Ongoing Program
+
+## Core Materials
+
+<div class="card-grid">
+  <a href="STUDENT_ONBOARDING_PLAN">
+    <p class="card-title">Onboarding Steps</p>
+    <p class="card-desc">Start here. Git and GitLab concepts, links to both repos, database access details, and everything you need before writing any code.</p>
+  </a>
+  <a href="taskList/wiscurds-development-structure">
+    <p class="card-title">Development Structure Overview</p>
+    <p class="card-desc">A visual overview of how Farm2Facts is built: the tech stack, who uses the platform, and how data moves through it.</p>
+  </a>
+  <a href="docs/guides/">
+    <p class="card-title">Workflow Guides</p>
+    <p class="card-desc">How we work: the issue-branch-PR process, Git workflow rules, and PR guidelines.</p>
+  </a>
+  <a href="references/">
+    <p class="card-title">Study Materials</p>
+    <p class="card-desc">Central index of study resources mapped to each sprint. Links to readings, documentation, and reference material interns should go through alongside their sprint tasks.</p>
+  </a>
+</div>
+
+## Completed Programs
 
 <details class="program-block program-laser" open>
   <summary class="program-block-header">
@@ -61,27 +84,6 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
     -->
   </div>
 </details>
-
-## Core Materials
-
-<div class="card-grid">
-  <a href="STUDENT_ONBOARDING_PLAN">
-    <p class="card-title">Onboarding Steps</p>
-    <p class="card-desc">Start here. Git and GitLab concepts, links to both repos, database access details, and everything you need before writing any code.</p>
-  </a>
-  <a href="taskList/wiscurds-development-structure">
-    <p class="card-title">Development Structure Overview</p>
-    <p class="card-desc">A visual overview of how Farm2Facts is built: the tech stack, who uses the platform, and how data moves through it.</p>
-  </a>
-  <a href="docs/guides/">
-    <p class="card-title">Workflow Guides</p>
-    <p class="card-desc">How we work: the issue-branch-PR process, Git workflow rules, and PR guidelines.</p>
-  </a>
-  <a href="references/">
-    <p class="card-title">Study Materials</p>
-    <p class="card-desc">Central index of study resources mapped to each sprint. Links to readings, documentation, and reference material interns should go through alongside their sprint tasks.</p>
-  </a>
-</div>
 
 ## Points of contact:
 
