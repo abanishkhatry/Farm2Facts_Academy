@@ -19,6 +19,15 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
 
 ## Ongoing Program
 
+<details class="program-block program-wiscurds-spring-2027" open>
+  <summary class="program-block-header">
+    <div class="program-eyebrow">Program</div>
+    <div class="program-name">WISCURDS (Spring 2027)</div>
+  </summary>
+  <div class="program-block-body">
+  </div>
+</details>
+
 ## Core Materials
 
 <div class="card-grid">

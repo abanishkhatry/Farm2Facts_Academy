@@ -340,6 +340,7 @@ summary.program-block-header:hover { opacity: 0.9; }
 }
 .program-laser .program-block-header  { background: var(--uw-red); }
 .program-wiscurds .program-block-header { background: #1557A5; }
+.program-wiscurds-spring-2027 .program-block-header { background: #2E7D32; }
 .program-block-body {
   padding: var(--space-5) var(--space-6);
   background: var(--white);
