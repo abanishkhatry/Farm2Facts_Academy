@@ -22,10 +22,10 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
 <details class="program-block program-laser" open>
   <summary class="program-block-header">
     <div class="program-eyebrow">Program</div>
-    <div class="program-name">LASER</div>
+    <div class="program-name">LASER (Summer 2026)</div>
   </summary>
   <div class="program-block-body">
-    <p class="program-status">Program LASER 2026 completed.</p>
+    <p class="program-status">Program LASER completed. How the program was run is documented in the Kaufman Lab's Box files, in the Development Team folder.</p>
     <!-- Curriculum & Tasks card hidden now that the program is complete. The page itself
          is still published at /taskList/curriculum-task-list. Restore this block to show it again.
     <div class="card-grid">
@@ -41,9 +41,13 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
 <details class="program-block program-wiscurds" open>
   <summary class="program-block-header">
     <div class="program-eyebrow">Program</div>
-    <div class="program-name">WISCURDS</div>
+    <div class="program-name">WISCURDS (Fall 2026)</div>
   </summary>
   <div class="program-block-body">
+    <p class="program-status">Program WISCURDS completed. How the program was run is documented in the Kaufman Lab's Box files, in the Development Team folder.</p>
+    <!-- Program cards hidden now that the program is complete. The pages themselves are
+         still published at /taskList/wiscurds-key-milestones and /taskList/wiscurds-phase-tasks.
+         Restore this block to show them again.
     <div class="card-grid is-stacked">
       <a href="{{ site.baseurl }}/taskList/wiscurds-key-milestones">
         <p class="card-title">Project Milestones</p>
@@ -54,6 +58,7 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
         <p class="card-desc">The task guide for each phase, published as that phase begins. The "what do I actually do" companion to Project Milestones.</p>
       </a>
     </div>
+    -->
   </div>
 </details>
 
