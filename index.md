@@ -57,7 +57,10 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
     <div class="program-name">LASER (Summer 2026)</div>
   </summary>
   <div class="program-block-body">
-    <p class="program-status">Program LASER completed. How the program was run is documented in the Kaufman Lab's Box files, in the Development Team folder.</p>
+    <ul class="program-details">
+      <li><strong>Status:</strong> Completed</li>
+      <li><strong>Documentation:</strong> <code>KaufmanLab/Farm2Facts/DevelopmentTeam/LASERProgram/</code></li>
+    </ul>
     <!-- Curriculum & Tasks card hidden now that the program is complete. The page itself
          is still published at /taskList/curriculum-task-list. Restore this block to show it again.
     <div class="card-grid">
@@ -76,7 +79,10 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
     <div class="program-name">WISCURDS (Fall 2026)</div>
   </summary>
   <div class="program-block-body">
-    <p class="program-status">Program WISCURDS completed. How the program was run is documented in the Kaufman Lab's Box files, in the Development Team folder.</p>
+    <ul class="program-details">
+      <li><strong>Status:</strong> Completed</li>
+      <li><strong>Documentation:</strong> <code>KaufmanLab/Farm2Facts/DevelopmentTeam/WISCURDSProgram/</code></li>
+    </ul>
     <!-- Program cards hidden now that the program is complete. The pages themselves are
          still published at /taskList/wiscurds-key-milestones and /taskList/wiscurds-phase-tasks.
          Restore this block to show them again.
