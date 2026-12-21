@@ -353,8 +353,19 @@ summary.program-block-header:hover { opacity: 0.9; }
 }
 .program-block-body .task-card table {
   margin: 0;
+  font-size: var(--fs-14);
+}
+.program-block-body .task-card th,
+.program-block-body .task-card td {
+  padding: var(--space-2) var(--space-3);
+}
+.program-block-body .task-card th:nth-child(2) {
+  width: 45%;
 }
 .program-block-body .task-card td:first-child {
+  white-space: nowrap;
+}
+.program-block-body .task-card td.date-cell {
   white-space: nowrap;
 }
 .program-block-body .task-card td ul {

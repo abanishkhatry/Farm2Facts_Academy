@@ -31,7 +31,7 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
         <div class="card-body">
           <table>
             <thead>
-              <tr><th>Sprint</th><th>Title</th><th>Assignees</th></tr>
+              <tr><th>Sprint</th><th>Title</th><th>Assignees</th><th>Released Date</th><th>Expected Completion Date</th></tr>
             </thead>
             <tbody>
               <tr>
@@ -48,6 +48,8 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
                     <li>Aditya</li>
                   </ul>
                 </td>
+                <td class="date-cell">Dec 21, 2026</td>
+                <td class="date-cell">Jan 4, 2027</td>
               </tr>
             </tbody>
           </table>
@@ -56,6 +58,20 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
       <details class="task-card">
         <summary>Project 2: API Integration</summary>
         <div class="card-body">
+          <table>
+            <thead>
+              <tr><th>Phase</th><th>Title</th><th>Assignees</th><th>Released Date</th><th>Expected Completion Date</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Phase 1</td>
+                <td><a href="https://git.doit.wisc.edu/at-trad/farmers-coalition/-/work_items/2" target="_blank" rel="noopener noreferrer">Wisconet soil readings for Individual Producer profiles</a></td>
+                <td>Soham</td>
+                <td class="date-cell">Dec 21, 2026</td>
+                <td class="date-cell">Jan 4, 2027</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </details>
     </div>
