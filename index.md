@@ -25,6 +25,40 @@ Farm2Facts is a UW-Madison initiative that supports farmers markets by collectin
     <div class="program-name">WISCURDS (Spring 2027)</div>
   </summary>
   <div class="program-block-body">
+    <div class="task-card-grid">
+      <details class="task-card">
+        <summary>Project 1: Admin Dashboard</summary>
+        <div class="card-body">
+          <table>
+            <thead>
+              <tr><th>Sprint</th><th>Title</th><th>Assignees</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sprint 1</td>
+                <td>
+                  <ul>
+                    <li><a href="https://git.doit.wisc.edu/at-trad/farm2facts-frontend/-/work_items/4" target="_blank" rel="noopener noreferrer">Admin Dashboard: download each chart and export the dashboard as a PDF</a></li>
+                    <li><a href="https://git.doit.wisc.edu/at-trad/farmers-coalition/-/work_items/1" target="_blank" rel="noopener noreferrer">Admin Dashboard: choose a time range for the whole dashboard and for each chart</a></li>
+                  </ul>
+                </td>
+                <td>
+                  <ul>
+                    <li>Yahia</li>
+                    <li>Aditya</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <details class="task-card">
+        <summary>Project 2: API Integration</summary>
+        <div class="card-body">
+        </div>
+      </details>
+    </div>
   </div>
 </details>
 
